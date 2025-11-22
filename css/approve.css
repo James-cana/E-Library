@@ -1,0 +1,180 @@
+.reservation-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin: 20px 0;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  font-size: 0.95rem;
+}
+
+.reservation-table th,
+.reservation-table td {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  text-overflow: ellipsis;
+  white-space: normal;
+  overflow: hidden;
+  text-align: center;
+}
+
+.reservation-table th {
+  background-color: #4361ee;
+  color: #fff;
+  font-weight: 600;
+  position: sticky;
+  top: 0;
+  cursor: pointer;
+  letter-spacing: 0.3px;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  white-space: nowrap;
+}
+
+.reservation-table th:hover {
+  background-color: #3f37c9;
+}
+
+.reservation-table tr:nth-child(even) {
+  background-color: #f9f9f9;
+}
+
+.reservation-table tr:hover {
+  background-color: #f1f1f1;
+}
+
+.table-container {
+  overflow-x: auto;
+  width: 100%;
+}
+
+.book-details-cell {
+  max-width: 300px;
+  word-wrap: break-word;
+  overflow: hidden;
+}
+
+.book-title {
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.book-author {
+  font-style: italic;
+  color: #666;
+}
+
+.student-info {
+  text-align: center;
+  color: #4361ee;
+  font-weight: 600;
+}
+
+.student-name {
+  font-weight: bold;
+  display: block;
+  margin-bottom: 5px;
+  white-space: nowrap;
+}
+
+.student-number {
+  font-weight: normal;
+  color: #666;
+  font-size: 0.9em;
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  white-space: nowrap;
+}
+
+.action-buttons .btn,
+.approve-btn,
+.reject-btn {
+  padding: 6px 12px;
+  border-radius: 4px;
+  font-size: 0.9em;
+  font-weight: 500;
+  text-decoration: none;
+  display: inline-block;
+  cursor: pointer;
+  text-align: center;
+  white-space: nowrap;
+  margin: 0 5px;
+  border: none;
+}
+
+.approve-btn {
+  background-color: #4361ee;
+  color: white;
+}
+
+.approve-btn:hover {
+  background-color: #3f37c9;
+}
+
+.reject-btn {
+  background-color: #f94144;
+  color: white;
+}
+
+.reject-btn:hover {
+  background-color: #c5283d;
+}
+
+.table-cover-image {
+  width: 110px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+/* Empty state styling */
+.empty-state-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  width: 100%;
+  text-align: center;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  background: #f9f9f9;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.empty-state-message p {
+  font-size: 18px;
+  margin: 0;
+  color: #555;
+}
+
+/* Mobile view */
+@media screen and (max-width: 768px) {
+  .desktop-view {
+    display: none;
+  }
+
+  .mobile-view {
+    display: block;
+  }
+}
+
+.mobile-admin-actions {
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #eee;
+  gap: 10px; /* <-- add this */
+}
+
+
+.mobile-admin-actions .approve-btn-mobile,
+.reject-btn-mobile {
+  width: 50%;
+}

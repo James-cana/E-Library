@@ -1,0 +1,231 @@
+.scanner-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 20px 0;
+}
+
+.scanner-page p {
+    text-align: center;
+}
+
+.scanner-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#reader {
+    width: 100%;
+    max-width: 500px;
+    margin-bottom: 20px;
+}
+
+.verification-form {
+    width: 100%;
+    max-width: 500px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    margin-top: 20px;
+}
+
+.verification-form .form-group {
+    margin-bottom: 15px;
+}
+
+.verification-result {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #f0f8ff;
+    border: 1px solid #b8daff;
+}
+
+.result-item {
+    margin-bottom: 8px;
+}
+
+.result-label {
+    font-weight: bold;
+    color: #4361ee;
+}
+
+.scan-message {
+    margin: 15px 0;
+    font-weight: bold;
+}
+
+/* Pending return badge */
+.return-pending-badge {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    margin-left: 10px;
+}
+
+/* Approval buttons */
+.action-buttons {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+
+.approve-btn {
+    background-color: #4caf50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.approve-btn:hover {
+    background-color: #388e3c;
+}
+
+.deny-btn {
+    background-color: #f44336;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.deny-btn:hover {
+    background-color: #d32f2f;
+}
+
+/* Tab styling */
+.tab-buttons {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+}
+
+.tab-button {
+    padding: 8px 15px;
+    background-color: #f0f0f0;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    border-radius: 4px;
+    margin: 0 5px;
+}
+
+.tab-button.active {
+    background-color: #4361ee;
+    color: white;
+    border-color: #4361ee;
+}
+
+.scan-tab {
+    display: none;
+}
+
+.scan-tab.active {
+    display: block;
+}
+
+/* SweetAlert2 custom styles */
+.swal2-title {
+    font-size: 1.5rem !important;
+}
+
+.swal2-html-container {
+    text-align: left !important;
+    font-size: 1rem !important;
+}
+
+/* Fixed SweetAlert2 Modal Layout */
+.verification-result-swal {
+    background-color: #f0f8ff;
+    border: 1px solid #b8daff;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 10px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.result-row {
+    display: flex;
+    margin-bottom: 10px;
+    align-items: flex-start;
+}
+
+.result-label-swal {
+    font-weight: bold;
+    color: #4361ee;
+    width: 130px;
+    min-width: 130px;
+    text-align: left;
+}
+
+.result-value {
+    flex: 1;
+    text-align: left;
+    word-break: break-word;
+    display: flex;
+    align-items: center;
+}
+
+.return-pending-badge-swal {
+    display: inline-block;
+    background-color: #ff9800;
+    color: white;
+    font-size: 0.8rem;
+    padding: 3px 8px;
+    border-radius: 12px;
+    margin-left: 10px;
+    white-space: nowrap;
+}
+
+.swal2-confirm.return-confirm {
+    background-color: #4caf50 !important;
+}
+
+.swal2-styled.swal2-confirm {
+    background-color: #4361ee !important;
+}
+
+/* Success message improvements */
+.success-message {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.success-message h2 {
+    color: #3C3C3C;
+}
+
+/* Make SweetAlert responsive on mobile */
+@media (max-width: 768px) {
+    .verification-result-swal {
+        padding: 10px;
+    }
+
+    .result-row {
+        flex-direction: column;
+        margin-bottom: 15px;
+    }
+
+    .result-label-swal {
+        width: 100%;
+        margin-bottom: 3px;
+    }
+
+    .result-value {
+        width: 100%;
+    }
+}

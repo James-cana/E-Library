@@ -1,0 +1,32 @@
+# Configuration files with sensitive data
+config.php
+*.env
+.env.*
+
+# Sensitive files
+account.txt
+
+# XAMPP specific files
+.htaccess.local
+
+# IDE and editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Uploads (if needed to be excluded)
+# uploads/covers/*
+
+# Temporary files
+tmp/
+temp/
+
